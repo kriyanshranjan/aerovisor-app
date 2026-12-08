@@ -1,0 +1,6 @@
+{
+  "name": "Mark L AR Suit",
+  "description": "Real-time browser AR Iron Man Mark 50 HUD with MediaPipe hand, face, and pose tracking, stealth edge vision, combat drones, and voice feedback.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
